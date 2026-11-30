@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/mefah1m/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/mefah1m/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mefah1m/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1357-apply-discount-every-n-orders](https://github.com/mefah1m/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/mefah1m/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1720-decode-xored-array](https://github.com/mefah1m/LeetCode/tree/master/1720-decode-xored-array) |
 | [1929-concatenation-of-array](https://github.com/mefah1m/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/mefah1m/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/mefah1m/LeetCode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/mefah1m/LeetCode/tree/master/0389-find-the-difference) |
+| [1357-apply-discount-every-n-orders](https://github.com/mefah1m/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Binary Search
 |  |
 | ------- |
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mefah1m/LeetCode/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/mefah1m/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
